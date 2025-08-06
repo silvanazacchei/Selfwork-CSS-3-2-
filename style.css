@@ -1,0 +1,188 @@
+nav{
+    display: flex;
+    background-color: bisque;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+nav:hover{
+    
+    background-color:aquamarine;
+    
+}
+
+.imgAulab{
+
+    width: 100px;
+    height: 100px;
+}
+
+.listitem{
+    display: flex;
+    list-style-type: none;
+    
+}
+
+.list{
+    display: flex;
+    text-decoration: none;
+    margin-right: 15px;
+    
+    
+}
+
+.list:hover{
+    
+    border-bottom: 2px solid black;
+}
+
+a{
+    text-decoration: none;
+}
+
+h1{
+    text-align: center;
+    color: white;
+    
+}
+h2{
+    color: chocolate;
+    
+}
+
+h3{
+    
+    color: black;
+}
+
+h4{
+    
+    color: darkgreen;
+    text-decoration: none;
+    
+}
+
+p{
+    color: red;
+    text-decoration: none;
+    
+    
+}
+header{
+    background-image: url(./media/imgComputer.png);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.titolo{
+    
+    text-align: center;
+}
+
+
+main{
+    display: flex;
+    background-image: url(./media/sfondo.jpg) ;
+    background-size:cover ;
+    background-position: center;
+    
+}
+
+
+.imgArticle{
+    
+    width: 300px;
+}
+
+.contArticle{
+    
+    display: flex;
+    width: 60%;
+}
+
+
+aside{
+    
+    background-color: lemonchiffon;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+footer{
+    
+    background-color: bisque;
+    display: flex;
+    justify-content: space-around;
+    color: black;
+    align-items: center;
+    margin-top: 50px;
+    height: 100px;
+    
+}
+
+.imgFooter{
+    
+    width: 50px;
+    height: 50px;
+    animation-name: Icon;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    position: fixed;
+    top: 450px;
+}
+
+@keyframes Icon{
+    
+    0%{
+        transform:translateY(100px);
+    }
+    100%{
+        transform: translateY(20px);
+    }
+}
+
+@media screen and (max-width: 670px){
+
+.list{
+    font-size: 10px;
+}
+
+.imgAulab{
+
+    width: 50px;
+    height: 50px;
+}
+
+.contArticle{
+
+    display: block;
+    width: 100%;
+}
+
+aside{
+
+    width: 100%;
+    display: block;
+}
+
+main{
+
+    display: block;
+
+}
+article{
+
+    margin: 20px 0px;
+}
+
+footer{
+
+    display: block;
+
+}
+}
